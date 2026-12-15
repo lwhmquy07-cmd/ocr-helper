@@ -1,4 +1,7 @@
 package com.example.screenocr
+import android.content.pm.ServiceInfo
+import android.util.DisplayMetrics
+
 
 import android.app.*
 import android.content.*
