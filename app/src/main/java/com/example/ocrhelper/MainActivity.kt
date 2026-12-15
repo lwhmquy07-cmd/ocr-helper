@@ -1,4 +1,6 @@
 package com.example.screenocr
+import com.example.ocrhelper.R
+
 
 import android.app.Activity
 import android.content.Intent
